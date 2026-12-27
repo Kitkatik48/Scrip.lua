@@ -1,4 +1,4 @@
-local SCRIPT_URL = "https://githubusercontent.com"
+local SCRIPT_URL = "https://raw.githubusercontent.com/Kitkatik48/Scrip.lua/refs/heads/main/Scrip.lua"
 
 if not game:IsLoaded() then
     game.Loaded:Wait()
